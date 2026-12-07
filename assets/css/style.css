@@ -65,8 +65,12 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .dropcap{float:right;font-family:var(--ff-serif);font-weight:700;font-size:4em;line-height:.78;padding-inline-end:.1em;margin-top:.05em;color:var(--terra)}
 .fn{display:inline-block;vertical-align:super;font-family:var(--ff-serif);font-size:.62em;line-height:1;color:var(--terra);
   padding:.1em .25em;margin-inline-start:.1em;border-bottom:1px solid transparent;transition:background .2s var(--ease),color .2s var(--ease)}
-.fn:hover{background:var(--terra);color:var(--paper)}
-.fn[aria-expanded="true"]{background:var(--terra);color:var(--paper)}
+.fn:hover{background:var(--terra);color:#fff}
+.fn[aria-expanded="true"]{background:#9d3a25;color:#fff;font-weight:700}
+@media (max-width:560px){
+  .fn{font-size:.74em;padding:.14em .32em}
+  .fn[aria-expanded="true"],.fn:hover{background:#9d3a25;color:#fff;font-weight:700}
+}
 
 .plate{padding-bottom:clamp(1rem,2vw,2rem)}
 .inset{margin:0;max-width:340px}
@@ -133,3 +137,6 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
   .js .reveal{opacity:1;transform:none}
   .js .h1 .mask>span{transform:none}
 }
+
+[id]{scroll-margin-top:78px}
+@media (max-width:640px){[id]{scroll-margin-top:66px}}
